@@ -1,0 +1,1610 @@
+Notes of 132 chapters
+
+Place value
+Adding whole numbers
+Subtracting whole numbers
+Carrying
+Borrowing
+
+DEFINITIONS
+
+- Borrow
+- Carry
+- Digit
+- Place Value
+- Whole Number
+
+Determining how addition and multiplication are related
+Multiplying whole numbers
+
+DEFINITIONS
+
+- Times
+- Units digit
+- Whole Number
+
+The meaning of Division
+Division of Whole Numbers
+Long Division with a 1-Digit Divisor
+Division with remainder
+
+DEFINITIONS
+
+- Dividend
+- Divisor
+- Quotient
+- Remainder
+
+Definition of Fractions
+Numerator & Denominator
+Equivalent Fractions
+Reducing Fractions
+Improper Fractions
+Mixed Numbers
+
+Converting from a Mixed Number to an Improper Fraction
+Converting from an Improper Fraction to a Mixed Number
+
+DEFINITIONS
+
+- Denominator
+- Equivalent Fractions
+- Fraction
+- Improper Fraction
+- Mixed number
+- Numerator
+- Reducing
+
+Adding and Subtracting Fractions with Like Denominators
+Finding Lowest Common Denominators
+Adding and Subtracting Fractions with Unlike Denominators
+
+DEFINITIONS
+
+- Denominator
+- Factor
+- Fraction
+- Improper Fraction
+- Least Common Denominator
+- Like Denominators
+- Mixed Number
+- Multiples of a Number
+- Numerator
+- Reducing
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+Multiplying Fractions
+Reducing Fractions
+Multiplying Whole Numbers and Fractions
+Multiplying Mixed Numbers & Improper Fractions
+
+DEFINITIONS
+
+- Cancelling
+- Denominator
+- Improper Fraction
+- Lowest Terms
+- Mixed Number
+- Numerator
+- Product
+- Reducing
+
+Dividing Fractions
+Reciprocals of Fractions
+Different Notations to Show the Division of Fractions
+
+DEFINITIONS
+
+- Compound Fraction
+- Reciprocal
+
+An Introduction to Decimal Numbers
+Place Value
+Adding Decimal Numbers
+Subtracting Decimal Numbers
+
+DEFINITIONS
+
+- Decimal Number
+- Decimal Point
+- Hundredths Place
+- Tenths Place
+
+Multiplying Decimal Numbers
+Dividing Decimal Numbers
+
+DEFINITIONS
+
+- Decimal Number
+- Decimal Point
+
+Real World Examples of Percents
+Defining the Term "Percent"
+Converting from Percents to Fractions
+From Percents to Decimals
+From Fractions to Decimals
+From Decimals to Fractions
+
+DEFINITIONS
+
+- Percent
+
+FORMULAS & RULES
+
+- Decimals to Fractions
+- Fractions to Decimals
+- Percents to Decimals
+
+Charles Truscott Watters
+
+Real World Examples of Percent Problems
+
+- Calculating Tips
+- Percent Reduction
+- Sales Tax
+- Percent as an amount of a whole
+- Percent reduction of an Item that is already on sale
+- Percent Increase
+
+DEFINITIONS
+
+- Percent
+
+Ratios
+Proportion
+Cross Multiplying
+
+DEFINITIONS
+
+- Cross Multiplying
+- Proportion
+- Ratio
+
+Exponentiation
+Order of Operations
+
+DEFINITIONS
+
+- Exponent
+- Exponentiation
+- Operation
+- Order of Operations
+
+Signed Numbers
+Absolute Values
+Working with a Number Line
+Addition & Subtraction of Signed Numbers
+Multiplication & Division of Signed Numbers
+Mixed Operations with Signed Numbers
+
+DEFINITIONS
+
+- Absolute Value
+- Integers
+- Negative Number
+- Number Line
+- Signed Number
+
+FORMULAS & RULES
+
+Rule 1
+Rule 2
+Rule 3
+Rule 4
+Rule 5
+
+Defining the Term "Square Root"
+Real World Examples of Square Roots
+Finding Square Roots of Two Perfect Squares
+Multiplying Square Roots
+Adding and Subtracting Square Roots
+Estimating Square Roots
+
+DEFINITIONS
+
+- Bisection Method
+- Perfect Square
+- Radical
+- Radical Symbol
+- Square Root
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+Numbers Raised to a Fractional Power
+Numbers Raised to a Negative Power
+
+DEFINITIONS
+
+- Square Root of a Number
+- Square Root
+
+FORMULAS AND RULES
+
+- Rule of Fractional Exponents
+- Rule of Negative Exponents
+
+The Coordinate Plane
+Definitions of Terms
+The x-Axis and y-Axis
+Ordered Pairs
+Plotting Ordered Pairs
+Graphing Lines on the Coordinate Plane
+Finding the Midpoint of a Line Segment
+
+DEFINITIONS
+
+- Cartesian Plane
+- Coordinate
+- Coordinate Plane
+- Midpoint
+- Ordered Pair
+- Origin
+- Quadrant
+- Slope
+- x-Axis
+- y-Axis
+
+FORMULAS & RULES
+
+- Midpoint of a Line Segment
+- Slope of a Straight Line
+
+Polygons
+Triangles
+Right Angles
+The Area and Perimeter of Triangles
+Parallelograms
+The Area and Perimeter of Parallelograms
+
+DEFINITIONS
+
+- Equiangular Triangle
+- Equilateral Triangle
+- Isosceles Triangle
+- Obtuse Triangle
+- Parallelogram
+- Quadrilateral
+- Rectangle
+
+- Right Angle
+- Right Triangle
+- Scalene Triangle
+- Square
+- Triangle
+- Vertex
+
+FORMULAS AND RULES
+
+- Parallelograms
+- Triangles
+
+Polygons with Many Sides
+Regular Polygons
+The sum of angles in a regular Polygons
+Circles
+The radius and diameter of a circle
+The circumference and area of a circle
+
+DEFINITIONS
+
+- Centre of the Circle
+- Circle
+- Circumference
+- Decagon
+- Diameter
+- Equiangular
+- Equilateral
+- Heptagon
+- Hexagon
+- Nonagon
+- Octagon
+- Pentagon
+- Pi
+- Radius
+- Regular Polygon
+
+FORMULAS & RULES
+
+- Area of a Circle
+- Circumference of a Circle
+- Sum of Degrees for a Regular Polygon
+
+Divisors & Factors
+Prime Numbers
+Prime Factorisation
+Greatest Common Divisors
+Least Common Factors
+Least Common Denominator
+
+DEFINITIONS
+
+- Divisor
+- Factor
+- Greatest Common Divisor (GCD)
+- Least Common Multiple (LCM)
+- Number Theory
+- Prime Factorisation
+- Prime Number
+
+FORMULAS & RULES
+
+- Finding the Greatest Common Factor
+- Finding the Least Common Denominator
+
+Even & Odd Numbers
+Parity
+Divisibility Properties
+Divisibility Shortcuts
+
+DEFINITIONS
+
+- Even Number
+- Odd Number
+- Parity
+
+FORMULAS & RULES
+
+- Addition and Subtraction Parity
+- Divisibility Rules:
+  - For 2
+  - For 3
+  - For 4
+  - For 5
+  - For 8
+  - For 9
+  - For 11
+
+- Multiplication Parity 
+
+Mean
+Median
+Mode
+Range
+
+DEFINITIONS
+
+- Mean
+- Median
+- Mode
+- Range
+
+Historical Background of Probability
+Sample Space & Outcome
+Multiplication Principle
+Calculating Probability
+Theoretical Probability
+
+DEFINITIONS
+
+- Multiplication Principle
+- Outcome
+- Sample Space
+
+FORMULAS & RULES
+
+- Theoretical Probability
+
+Variables & Exponents
+Adding Algebraic Expressions
+Multiplying Algebraic Expressions
+Dividing Algebraic Expressions
+
+DEFINITIONS
+
+- Algebraic Expression
+- Numerical Coefficient
+- Variable
+
+FORMULAS & RULES
+
+- Adding Expressions with Variables
+- Dividing Expressions with Variables
+- Multiplying Expressions with Variables
+
+1 - Basics of Mathematics
+
+1. Addition and Subtraction
+2. Multiplication
+3. Long Division
+4. Introduction to Fractions
+5. Adding and Subtracting Fractions
+6. Multiplying Fractions
+7. Dividing Fractions
+8. Adding and Subtracting Decimals
+9. Multiplying and Dividing Decimals
+10. Fractions, Decimals, and Percents
+11. Percent Problems
+12. Ratios and Proportions
+13. Exponents and Order of Operations
+14. Negative and Positive Integers
+15. Introduction to Square Roots
+16. Negative and Fractional Powers
+17. Graphing in the Coordinate Plane
+18. Geometry—Triangles and Quadrilaterals
+19. Geometry—Polygons and Circles
+20. Number Theory—Prime Numbers and Divisors
+21. Number Theory—Divisibility Tricks
+22. Introduction to Statistics
+23. Introduction to Probability
+24. Introduction to Algebra
+
+Charles Truscott Watters
+
+Signed Numbers
+Absolute Value
+Operations with Signed Numbers
+Fractions
+
+DEFINITIONS
+
+- Absolute Value
+
+Order of Operations
+
+DEFINITIONS
+
+- Sum
+- Difference
+- Product
+- Quotient
+- Exponent
+
+PEMDAS
+
+Percents
+Decimals
+Fractions
+Conversion between Percents, Decimals and Fractions
+
+DEFINITIONS
+
+- Percent
+- Decimal
+- Fraction
+- Numerator
+- Denominator
+
+Definitions: Algebraic Expression, Variable, Equation
+
+Translate words into an Algebraic expression
+Translate a word problem into an Equation
+
+DEFINITIONS:
+
+- Algebraic Expression
+- Variable
+- Equation
+
+Simplifying Algebraic Expressions
+Evaluate Algebraic Expressions by plugging in a number
+Adding, Subtracting, Multiplying and Dividing Terms
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+Graphing in the Coordinate Plane
+History of the Cartesian Plane
+Ordered Pairs
+
+DEFINITIONS & FORMULAS
+Cartesian or x, y Plane
+X axis
+Y axis
+Origin
+Quadrants
+X Coordinate or Abcissa
+Y Coordinate or Ordinate
+Ordered Pair
+
+Solving One-Step Equations
+Solving Two-Step Equations
+Substituting to See if the Equation is Solved Properly
+
+DEFINITIONS AND FORMULAS
+
+Solution of an Equation
+One Step Equation
+Two Step Equation
+
+Solving Complex Linear Equations
+
+DEFINITIONS
+
+Identity
+
+Defining Slope
+Determining Slope from a Graph
+Determining Slope from Two-Points on a Line
+Negative & Positive Slope
+Slope of Horizontal & Vertical Lines
+
+DEFINITIONS
+
+Slope
+
+Slope-Intercept Form of a Line
+Drawing Graphs based on Slope-Intercept Form
+
+DEFINITIONS
+
+Slope Intercept Form of a Line
+
+Point-Slope Equation of a Line
+
+DEFINITIONS & FORMULAS
+
+Point-Slope Form
+
+Parallel Lines
+Perpendicular Lines
+
+How to Find a Line That is Parallel to Another
+How to Find a Line That Is Perpendicular to Another
+
+DEFINITIONS & FORMULAS
+
+Parallel Lines
+Perpendicular Lines
+
+Using Tables of Facts or Values to Determine a Linear Equation
+
+DEFINITIONS & FORMULAS
+
+Slope
+
+Linear Equations in the Real World
+
+Summary
+
+Linear Equations Show the Graph of a Line, and Also Represent a Function in Which There is Constant Change
+
+- Car Travelling, Speed and Position
+- Celsius to Fahrenheit
+
+Solving Systems of Linear Equations by Graphing
+Solving Systems of Linear Equations by Substitution
+
+DEFINITIONS & FORMULAS
+
+- System of Linear Equations
+- Solution to the System
+
+Solving Linear Equations by Elimination
+
+When Solving systems of Linear Equations we sometimes need to manipulate the numbers to eliminate a variable. Once we have done the elimination, we can use substitution.
+
+We eliminate by combining the two Equations in such a way that one of the variables goes away
+
+- Simple Addition or Subtraction
+- Multiplying the Equations
+
+Vertically aligning the like terms, changing the signs of the second equation
+
+Basic properties of inequalities
+Inequalities on the number line
+Graphing inequalities in the Cartesian Plane
+
+The form of Quadratic Equations
+Parabolas - the Graphs of Quadratic Equations
+Simplifying Expressions
+Factoring out a GCF (Greatest Common Factor)
+The FOIL Method
+
+DEFINITIONS & FORMULAS
+
+Quadratic Equation
+Parabolas
+
+Finding Solutions for Quadratic Equations
+Zeros of the Equation
+Factoring Quadratic Equations
+
+DEFINITIONS & FORMULAS
+
+Zeros of the Equation
+Binomial
+Trinomial
+
+Factoring Quadratic Polynomials that have no constant
+Factoring the difference of two Squares
+Factoring perfect Trinomials
+
+DEFINITIONS & FORMULAS
+
+Constant term
+Perfect Square trinomials
+Difference of Two Squares
+
+Definition of the Quadratic Formula
+Solving Equations using the Quadratic Formula
+
+DEFINITIONS AND FORMULAS
+
+The Quadratic formula
+
+Domain and Range of a Function
+Completing the Square to Solve Quadratic Equations
+
+DEFINITIONS & FORMULAS
+
+Function
+Domain of a Function
+Range of a Function
+Vertex
+
+Parabolas 
+Graphing Quadratic Equations
+
+DEFINITIONS AND FORMULAS
+
+Parabola
+Vertex of a Parabola
+
+Using Quadratic Equations to Model Real World Problems
+
+Right Triangles
+Hypotenuse
+Pythagorean Theorem
+
+DEFINITIONS AND FORMULAS
+
+Right Triangle
+Hypotenuse
+Legs of a Triangle
+Pythagorean Theorem
+
+Polynomial Definition
+Degree of a Polynomial
+Leading Coefficient
+Graphs of Polynomials
+
+DEFINITIONS AND FORMULAS
+
+Polynomial
+Degree of a Polynomial
+Leading Coefficient
+
+Adding, Subtracting, Multiplying & Dividing Polynomials
+
+Rational Expressions
+Simplifying Rational Expressions
+Adding and Subtracting Rational Expressions
+Finding common Denominators of rational Expressions
+
+DEFINITIONS & FORMULAS
+
+Rational Expression
+
+Multiplication of Rational Expressions
+Division of Rational Expressions
+
+x-Intercepts of Rational Functions
+Vertical Asymptotes
+Horizontal Asymptotes
+
+DEFINITIONS & FORMULAS
+
+Vertical Asymptotes
+Horizontal Asymptotes
+Dominant Term
+
+Graphing Rational Functions
+
+x & y Intercepts
+Horizontal & Vertical Asymptotes
+Rational Functions
+
+Radical Expressions
+Simplifying Radical Expressions
+Addition and Subtraction of Rational Expressions
+
+DEFINITIONS & FORMULAS
+
+Radical Expression
+
+Radical Equations
+Solving Radical Equations
+
+DEFINITIONS & FORMULAS
+
+Radical Equations
+Extraneous Solutions
+
+Graphing Radical Functions
+
+DEFINITIONS & FORMULAS
+
+Domain
+Radical Symbol
+List of Values
+Ordered Pairs
+Shifting of Graph
+
+Sequences
+Geometric Sequences
+Arithmetic Sequences
+
+DEFINITIONS & FORMULAS
+
+Sequence
+Term
+Geometric Sequence
+Arithmetic Sequence
+Common Difference
+
+Finding Formulas for Sequences
+Finding Patterns in Sequences
+Building Sequences
+
+DEFINITIONS & FORMULAS
+
+First Difference
+Second Difference
+
+nth Term of an Arithmetic sequence
+Slope
+Slope Intercept formula
+Point Slope formula
+
+Pythagorean Theorem
+Quadratic Formula
+Vertex of a Parabola
+
+2 - Algebra I
+
+1. An Introduction to the Course
+2. Order of Operations
+3. Percents, Decimals, and Fractions
+4. Variables and Algebraic Expressions
+5. Operations and Expressions
+6. Principles of Graphing in 2 Dimensions
+7. Solving Linear Equations, Part 1
+8. Solving Linear Equations, Part 2
+9. Slope of a Line
+10. Graphing Linear Equations, Part 1
+11. Graphing Linear Equations, Part 2
+12. Parallel and Perpendicular Lines
+13. Solving Word Problems with Linear Equations
+14. Linear Equations for Real-World Data
+15. Systems of Linear Equations, Part 1
+16. Systems of Linear Equations, Part 2
+17. Linear Inequalities
+18. An Introduction to Quadratic Polynomials
+19. Factoring Trinomials
+ 20. Quadratic Equations—Factoring
+21. Quadratic Equations—The Quadratic Formula
+22. Quadratic Equations—Completing the Square
+23. Representations of Quadratic Functions
+24. Quadratic Equations in the Real World
+25. The Pythagorean Theorem
+26. Polynomials of Higher Degree
+27. Operations and Polynomials
+28. Rational Expressions, Part 1
+29. Rational Expressions, Part 2                     
+30. Graphing Rational Functions, Part 1
+31. Graphing Rational Functions, Part 2
+32. Radical Expressions
+33. Solving Radical Equations
+34. Graphing Radical Functions
+35. Sequences and Pattern Recognition, Part 1
+36. Sequences and Pattern Recognition, Part 2
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+Order of Operations
+Laws of Exponents
+
+Understanding the idea of a solution of a linear equation
+Learning how to solve a variety of Linear Equations
+
+DEFINITIONS
+
+- Identity
+- Solution of a Linear Equation
+
+Understanding the idea of Absolute Values (In relation to the real number line)
+Learning how to solve Equations that involve absolute values
+
+DEFINITIONS
+
+- Absolute Value
+- Extraneous Solution
+- Origin
+
+Linear Equations and Functions
+
+The Slope-Intercept Formula and the Point-Slope Formula for Lines
+The Concept of Parallel Lines & How to Identify Them
+The Concept of Perpendicular Lines & How to Identify Them
+
+DEFINITIONS
+
+- Parallel
+- Perpendicular Lines
+- Point-Slope Form
+- Slope-Intercept Form
+
+Sketching the Graph of a Line Given Its Equation
+
+Learning Different Ways to Transform the Graph of One Function into the Graph of Another Function by Shifting the Graph to the Left or Right - And possibly even flipping the Graph around its Axes
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+The Concept of a Function
+The meaning of Domain and Range of a Function & How to Identify Them
+The vertical line test which helps is identify from the graph whether an Equation is a function
+
+DEFINITIONS 
+
+Composition of Two Functions
+Domain of a Function
+Function
+Range of a Function
+Vertical Line Test
+
+The Concept of a system of Linear Equations and what a solution of such a system means
+
+Envisioning a solution of a system of Linear Equations by Graphing
+
+Using graphing to solve a system of Linear Equations
+
+DEFINITIONS & FORMULAS
+
+Dependent System
+Inconsistent System
+Independent System
+Solution of a System of Linear Equations
+
+Solving systems of Linear Equations with the methods of Substitution and Elimination
+
+Solving systems of Linear Equations with 3 Variables
+
+Graphing the Solution Set of One Inequality
+Solving Systems of Linear Inequalities
+
+DEFINITIONS & FORMULAS
+
+Strict Inequality
+
+Quadratic Function
+Parabolas - the Graphs of Quadratic Equations
+
+DEFINITIONS & FORMULAS
+
+Parabola
+Quadratic Function
+Vertex of the Parabola
+
+Factoring Quadratic Polynomials by using
+
+- Greatest Common Factor
+- The opposite of FOIL (First, outer, inner, last)
+
+Solving Quadratic Equations with Factoring
+
+DEFINITIONS & FORMULAS
+
+x-Intercept
+
+The set of Complex Numbers
+Solving Quadratic Equations by Using Square Roots
+
+DEFINITIONS & FORMULAS
+
+i, the Imaginary unit which equals the Square Root of Minus One
+
+How to complete the Square
+Using Completing the Square to
+
+- quickly identify the Vertex of a Parabola
+- solve Quadratic Equations
+
+DEFINITIONS & FORMULAS
+
+Completing the Square
+
+Definition of the Quadratic Formula
+Solving Equations by Using the Quadratic Formula
+Definition of the Discriminant
+Using the Sign of the Discriminant to Quickly Determine the Number of Real Number Solutions of a Quadratic Equation
+
+DEFINITIONS AND FORMULAS
+
+The Quadratic Formula
+The Discriminant
+
+The definition of a Quadratic Inequality
+Solving Quadratic Inequalities
+Solving Systems of Quadratic Inequalities
+
+DEFINITIONS & FORMULAS
+
+Quadratic Inequality
+
+General History of Conic Sections
+Geometric Definition of Parabolas and Hyperbolas
+Equations related to Parabolas and Hyperbolas
+
+DEFINITIONS & FORMULAS
+
+Directix
+Focus
+Hyperbola
+Parabola
+Standard Form of the Equation of a Hyperbola
+Vertices
+Asymptotes
+
+Continued Discussion of Conic Sections
+
+Ellipses
+Circles
+
+DEFINITIONS & FORMULAS
+
+Centre of the Circle
+Circle
+Eccentricity of the Ellipse
+Ellipse
+Major / Minor Axis of the Ellipse
+Vertices of the Ellipse
+
+Standard Form of the Equation of an Ellipse
+Standard Form of the Equation of a Circle
+
+The definition of a Polynomial
+The degree of a Polynomial
+Classifying Polynomials by:
+- Degree
+- Number of Terms
+
+Evaluating a Polynomial at a Value of the Variable
+
+DEFINITIONS & FORMULAS
+
+Degree of a Polynomial
+Leading Coefficient of a Polynomial
+Polynomial
+Standard Form of a Polynomial
+
+Monomial, Binomial, Trinomial
+
+Linear, Quadratic, cubic, Quartic, quintic Polynomials 
+
+Graphs of Polynomials
+The behaviour of the "ends" of the Graph of a Polynomial
+The number of x-Intercepts of a Graph of a Polynomial
+
+Combining Polynomials
+Using the Operations of Addition, Subtraction, Multiplication, Division & composing of 2 Polynomials
+
+DEFINITIONS & FORMULAS
+
+Composing
+
+Solving specific Polynomial Equations Using Factoring
+
+DEFINITIONS & FORMULAS
+
+Factoring the differences of 2 cubes
+
+The rational Roots Theorem
+The factor Theorem
+
+DEFINITIONS & FORMULAS
+
+Factor Theorem
+Rational Roots Theorem
+
+Descartes Rule of Signs
+The Fundamental Theorem of Algebra
+
+DEFINITIONS & FORMULAS
+
+By-product of the Fundamental Theorem of Algebra
+
+Descartes Rule of Signs
+
+Fundamental Theorem of Algebra
+
+The idea of the nth root of a Number
+Simplifying a variety of expressions involving nth Roots
+Rationalising the Denominator of a Fraction
+
+DEFINITIONS & FORMULAS
+
+nth root
+Connecting Radicals to Rational Exponents
+Solving Equations that Involve Radicals or Rational Exponents
+Checking for extraneous solutions to an Equation
+
+DEFINITIONS & FORMULAS
+
+Extraneous Solution
+
+Determining the Domain of a Function that Involves Rational Powers or Radicals
+Plotting Graphs of Functions that Involve Rational Powers or Radicals
+
+The definition of a Rational Function
+The domain of a Rational function
+Horizontal and vertical asymptotes
+Graphs of Rational Functions
+
+DEFINITIONS & FORMULAS
+
+Domain of a Rational Function
+Rational Function
+
+Combining Rational Functions using Addition, Subtraction, Multiplication, Division and Composition
+
+Partial Fracrions
+
+DEFINITIONS & FORMULAS
+
+Method of Partial Fractions
+Basic Methods of Partial Fractions
+Repeated Linear Term in the Denominator
+Irreducible Quadratic Term in the Denominator
+
+3 - Algebra II
+
+01. An Introduction to Algebra II
+02. Solving Linear Equations
+03. Solving Equations Involving Absolute Values
+04. Linear Equations and Functions
+05. Graphing Essentials.
+06. Functions—Introduction, Examples, Terminology
+07. Systems of 2 Linear Equations, Part 1
+08. Systems of 2 Linear Equations, Part 2
+09. Systems of 3 Linear Equations
+10. Solving Systems of Linear Inequalities
+11. An Introduction to Quadratic Functions
+12. Quadratic Equations—Factoring
+13. Quadratic Equations—Square Roots
+14. Completing the Square
+15. Using the Quadratic Formula
+16. Solving Quadratic Inequalities
+17. Conic Sections—Parabolas and Hyperbolas
+18. Conic Sections—Circles and Ellipses
+19. An Introduction to Polynomials
+20. Graphing Polynomial Functions
+21. Combining Polynomials.
+22. Solving Special Polynomial Equations
+23. Rational Roots of Polynomial Equations
+24. The Fundamental Theorem of Algebra
+25. Roots and Radical Expressions
+26. Solving Equations Involving Radicals
+27. Graphing Power, Radical, and Root Functions
+28. An Introduction to Rational Functions
+29. The Algebra of Rational Functions
+30. Partial Fractions
+31. An Introduction to Exponential Functions
+32. An Introduction to Logarithmic Functions
+33. Uses of Exponential and Logarithmic Functions
+34. The Binomial Theorem
+35. Permutations and Combinations
+36. Elementary Probability
+
+Charles Truscott Watters
+disabledmathematician@gmail.com
+
+Functions
+Domain & Range
+
+DEFINITIONS & PROPERTIES
+
+Function
+Domain
+Range
+Independent Variable
+Dependent Variable
+Vertical Line Test
+
+Polynomial Functions
+Linear & Quadratic Functions
+Zeros or Roots of Equations
+The Quadratic Formula
+Even & Odd Functions 
+Intermediate Value Theorem
+
+DEFINITIONS & PROPERTIES
+
+Polynomial Function
+Linear Polynomial
+Quadratic Polynomial
+Zero or Root of a Function
+Even / Odd Functions
+
+THEOREMS & FORMULAS
+
+Quadratic Formula
+Intermediate Value Theorem
+
+Imaginary unit i
+Set of Complex Numbers
+Complex Conjugates
+Sums, Products, & Quotients of Complex Numbers
+The Fundamental Theorem of Algebra
+Graphing Complex Numbers in the Complex Plane
+Fractals & the Mandelbrot Set
+
+DEFINITIONS & FORMULAS
+
+Imaginary unit i 
+Set of Complex or Imaginary Numbers
+Standard Form
+Complex Conjugate
+Complex Plane
+Mandelbrot Set
+
+THEOREM
+
+Fundamental Theorem of Algebra
+
+Rational Functions
+Horizontal and Vertical Asymptotes
+
+DEFINITIONS & PROPERTIES
+
+Rational Function
+Domain
+Vertical Asymptotes
+Horizontal Asymptotes
+
+Test for Horizontal Asymptotes
+
+Combinations of Functions
+Inverse Functions
+Graphs of Inverse Functions
+One-to-One Functions & the Horizontal Line Test
+Finding Inverse Functions
+
+DEFINITIONS & PROPERTIES
+
+Addition & Multiplication of Functions
+Composition of 2 Functions
+Domain
+Inverse
+Uniqueness
+Graphs & Symmetry
+One-to-One
+Horizontal Line Test
+
+Interval Notation
+Properties of Inequalities
+Inequalities involving Absolute Values
+
+Interval Notation
+Properties of Inequalities
+
+Exponential Notation
+Review of Exponents
+Graphs of Exponential Functions
+The natural base e
+The natural Exponential Function
+
+DEFINITIONS & PROPERTIES
+
+Exponential Function
+Domain & Range of an Exponential Function
+Increasing/ Decreasing
+Intercept, Asymptote
+One-to-One / Inverse
+Natural base e
+Natural Exponential Function
+
+Logarithmic Functions
+Common Logarithms and Natural Logarithms
+Properties of Logarithms
+Graphs of Logarithmic Functions
+The Rule of 70
+
+DEFINITIONS & PROPERTIES
+
+Logarithmic Function
+Common Logarithms
+Domain, Range
+Increasing / Decreasing
+Intercept, Aymptote
+Logarithmic Equations - One-to-One, Inverse
+Graphs of Logarithmic and Exponential Functions
+Natural Logarithmic Function
+
+Rule of 70, Properties of Logarithms
+
+The change of base formula
+Logarithms of Products, Quotients & Powers
+Applications of Logarithms
+
+THEOREMS & PROPERTIES
+
+Change of Base
+Rule of 71
+Logarithm of Product, Logarithm of Quotient, Logarithm of Power
+
+Equations Involving Logarithms and Exponents
+Approximate Solutions
+Applications
+
+Exponential and Logarithmic Models
+Exponential Growth & Decay
+Gaussian Models
+Logistic Growth Models
+Newton's Law of Cooling
+
+Models: Exponential Growth, Exponential Decay, Gaussian Model, Logistic Growth, Newton's Law of Cooling
+
+Definition of Angle
+Coterminal Angle
+Complementary & Supplementary Angles
+Degree Measure & Radian Measure
+Other Units of Angle Measurement: Minutes & Seconds
+Arc Length Formula
+Linear & Angular Speed
+
+DEFINITIONS & FORMULAS
+
+Angle, Vertex
+Positive angles, negative angles
+Coterminal Angles
+Degree
+Acute Angle, Right Angle
+Obtuse Angle, Straight Angle
+Full Revolution
+Complementary, Supplementary
+Radian
+Minute
+Second
+Linear Speed
+Angular Speed
+Quadrant
+
+Pythagorean Theorem
+Triangle Definition of Trigonometric Functions
+Trigonometric Values for 30 deg, 45 deg, 60 deg
+
+DEFINITIONS & PROPERTIES
+
+sin theta, cos theta, tan theta
+csc theta, sec theta, cot theta
+
+THEOREMS & IDENTITIES
+
+Pythagorean Theorem
+Pythagorean Identities (3)
+Reciprocal Relationships (3)
+
+Trigonometric Functions for an Arbitrary Angle
+Quadrants and the Sign of Trigonometric Functions
+Trigonometric Values for Common Angles
+Reference Angles
+Trigonometric Functions as Functions of Real Numbers
+
+DEFINITIONS
+
+Theta, Angle
+x, y point
+sin theta, cos theta, tan theta
+csc theta, sec theta, cot theta
+Reference Angle Theta Prime
+Terminal Side
+Horizontal Axis
+
+Quadrants and the Signs of Trig Functions
+Trigonometric Values of Common Angles
+
+Graphs of the Sine & Cosine Functions
+Graphs of General Sine & Cosine Functions where y = d + asin(bx - c) & y = d + acos(bx - c)
+
+Amplitude
+Period
+Horizontal Translations and Phase Shifts
+Vertical Translations
+
+DEFINITIONS
+
+General Sine & Cosine Functions
+Amplitude
+Period
+Phase Shift
+Vertical Translation
+
+Graphs of Other Trigonometric Functions
+Graphs of General Trigonometric Functions
+Damped Trigonometric Graphs
+
+Inverse Trigonometric Functions
+Graphs of Inverse Trigonometric Functions
+Inverse Properties
+
+Trigonometric Identities
+Graphs of Inverse Trigonometric Functions
+
+FORMULAS & IDENTITIES
+
+- Fundamental Identities (6)
+
+- Cofunction Identities (3)
+
+- Reciprocal Identities (3)
+
+Trigonometric Equations
+Approximate Solutions to Trigonometric Equations 
+
+Sum & Difference Formulas (3)
+Double Angle Formulas (2)
+Power Reducing Formulas (2)
+
+The law of sines
+Angle-angle-side (AAS) and Angle-side-angle (ADA) Problems
+Side-side-angle (SSA) Problems
+Area Formula
+
+DEFINITIONS
+
+- Law of Sines
+
+- Area Formula
+
+The law of Cosines
+Side-side-side (SSS) and Side-angle-side (SAS) Problems
+Side-side-angle (SSA) Problems
+Heron's Area Formula
+
+DEFINITIONS
+
+- Law of Cosines
+- Heron's Area Formula
+
+Vectors
+Vector Operations
+Unit Vectors
+
+DEFINITIONS & FORMULAS
+
+Directed Line Segment
+Initial Point, Terminal Point
+Length / Magnitude
+Equivalent / Vector
+Standard Position, Components
+Component Form
+Vector / Unit Vector
+Standard unit Vector i & j
+Trigonometric Form
+Scalar
+
+VECTOR OPERATIONS
+Addition
+Scalar Multiplication
+
+The Trigonometric form of a Complex Number
+Multiplication & Division Using the Trigonometric Form
+De-Moivre's Theorem
+
+DEFINITIONS & THEOREMS
+
+Absolute Value, Modulus 
+Trigonometric Form
+Multiplication & Division Using the Trigonometric Form
+De-Moivre's Theorem
+Complex Roots
+
+Systems of Linear Equations
+The Method of Substitution
+Gaussian Elimination & Elementary Row Operations
+Matrix Representation of a Linear System
+
+DEFINITIONS
+
+Elementary Row Operations for Systems of Linear Equations
+Elementary Row Operations for Matrices
+
+Matrices
+Addition & Scalar Multiplication of Matrices
+Matrix Multiplication
+Applications to Systems of Linear Equations
+
+DEFINITIONS
+
+Matrix, Order / Size, Rows, Columns
+Two Matrices are Equal if
+Sum of Two Matrices
+Scalar Multiple
+Zero Matrix
+Identity Matrix
+Product of Two m x p Matrices
+
+Inverses of Matrices
+Inverse of a 2 x 2 Matrix
+Determinants
+
+DEFINITIONS & FORMULAS
+
+Inverse
+Determinant
+Matrix Inverse Algorithm
+Formula for 2 x 2 Matrices
+
+Cramer's Rule
+Applications of Linear Systems
+Computer Graphics
+
+DEFINITIONS
+
+Cramer's Rule
+
+Conic Sections
+Circles
+Parabolas
+
+DEFINITIONS
+
+Conic Section
+Circle, Centre of, Radius
+Parabola
+Directix, Focus, Axis
+
+FORMULAS
+
+Standard Form of a Circle
+Standard Form of Parabolas with Vertex at (h, k)
+
+- Vertical Axis, Directix
+- Horizontal Axis, Directix
+
+Ellipses
+Hyperbolas
+
+DEFINITIONS
+
+Ellipse, Foci, Major Axis, Centre, Minor Axis
+Eccentricity
+Hyperbola, Foci, Vertices, Transverse Axis, Centre
+
+FORMULAS
+
+Standard Form of an Ellipse
+
+- Horizontal Major Axis
+- Vertical Major Axis
+- Foci
+
+Standard Form of a Hyperbolas
+
+- Transverse Axis, Horizontal
+- Transverse Axis, Vertical
+- Vertices, Foci
+
+Parametric Equations
+Eliminating the Parameter
+
+DEFINITIONS
+
+Plane Curve
+Parametric Equatiojs
+Parameter
+Orientation
+
+FORMULAS
+
+Parametric Equation of a Line Through 2 Points
+Path of a Projectile
+
+Polar Coordinates
+Coordinate Conversion
+Polar Equations & Graphs
+
+DEFINITIONS
+
+Polar Coordinates
+
+CONVERSION FORMULAS (2)
+Related to Rectangular Coordinates By
+
+Sequences
+Limits of Sequences
+Summation Notation
+Series
+Geometric Series
+
+DEFINITIONS
+
+Infinite Sequence
+Fibonacci Sequence
+Factorial
+Sum, Upper Limit, Lower Limit
+
+Infinite Geometric Series
+Geometric Series
+
+THEOREMS
+
+Sum of a Finite Geometric Series
+Sum of an Infinite Geometric Series
+
+Counting Principles
+Permutations
+Combinations
+
+DEFINITIONS
+
+Fundamental Counting Principle
+Permutations
+
+FORMULAS
+
+Number of Permutations of
+
+- n elements
+- n elements taken r at a time
+
+Number of Combinations of n elements taken r at a time
+
+Sample Spaces
+Probability
+Mutually Exclusive Events
+The complement of an event
+
+DEFINITIONS
+
+Experiment
+Outcomes
+Sample Space
+Event
+Event, Equally Likely Outcomes
+Probability
+Mutually Exclusive
+Complement
+
+FORMULAS (3 of)
+
+The Global Positioning System
+Introduction to Calculus: The Tangent Line Problem
+
+DEFINITIONS
+
+GPS
+
+Mathematics Describing the Real World: Precalculus & Trigonometry
+
+01. An Introduction to Precalculus—Functions
+02. Polynomial Functions and Zeros
+03. Complex Numbers
+04. Rational Functions
+05. Inverse Functions
+06. Solving Inequalities
+07. Exponential Functions
+08. Logarithmic Functions
+09. Properties of Logarithms
+10. Exponential and Logarithmic Equations
+11. Exponential and Logarithmic Models
+12. Introduction to Trigonometry and Angles
+13. Trigonometric Functions—Right Triangle Definition
+14. Trigonometric Functions—Arbitrary Angle Definition
+15. Graphs of Sine and Cosine Functions
+16. Graphs of Other Trigonometric Functions
+17. Inverse Trigonometric Functions
+18. Trigonometric Identities
+19. Trigonometric Equations
+20. Sum and Difference Formulas
+21. Law of Sines
+22. Law of Cosines
+23. Introduction to Vectors
+24. Trigonometric Form of a Complex Number
+25. Systems of Linear Equations and Matrices
+26. Operations with Matrices
+27. Inverses and Determinants of Matrices
+28. Applications of Linear Systems and Matrices
+29. Circles and Parabolas
+30. Ellipses and Hyperbolas
+31. Parametric Equations
+32. Polar Coordinates
+33. Sequences and Series
+34. Counting Principles
+35. Elementary Probability
+36. GPS Devices and Looking Forward to Calculus
