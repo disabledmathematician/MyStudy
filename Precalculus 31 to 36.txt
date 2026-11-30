@@ -4,7 +4,7 @@ Eliminating the Parameter
 DEFINITIONS
 
 Plane Curve
-Parametric Equatiojs
+Parametric Equations
 Parameter
 Orientation
 
