@@ -10,7 +10,7 @@ Orientation
 
 FORMULAS
 
-Parametric Equation of a Line Through 2 Pointe
+Parametric Equation of a Line Through 2 Points
 Path of a Projectile
 
 Polar Coordinates
