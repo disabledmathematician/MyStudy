@@ -94,4 +94,3 @@ Point Slope formula
 Pythagorean Theorem
 Quadratic Formula
 Vertex of a Parabola
-

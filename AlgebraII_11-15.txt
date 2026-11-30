@@ -1,4 +1,4 @@
-Quadratic Functuon
+Quadratic Function
 Parabolas - the Graphs of Quadratic Equations
 
 DEFINITIONS & FORMULAS
@@ -44,6 +44,3 @@ DEFINITIONS AND FORMULAS
 
 The Quadratic Formula
 The Discriminant
-
-
-

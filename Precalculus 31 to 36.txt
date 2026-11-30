@@ -1,0 +1,89 @@
+Parametric Equations
+Eliminating the Parameter
+
+DEFINITIONS
+
+Plane Curve
+Parametric Equatiojs
+Parameter
+Orientation
+
+FORMULAS
+
+Parametric Equation of a Line Through 2 Pointe
+Path of a Projectile
+
+Polar Coordinates
+Coordinate Conversion
+Polar Equations & Graphs
+
+DEFINITIONS
+
+Polar Coordinates
+
+CONVERSION FORMULAS (2)
+Related to Rectangular Coordinates By
+
+Sequences
+Limits of Sequences
+Summation Notation
+Series
+Geometric Series
+
+DEFINITIONS
+
+Infinite Sequence
+Fibonacci Sequence
+Factorial
+Sum, Upper Limit, Lower Limit
+
+Infinite Geometric Series
+Geometric Series
+
+THEOREMS
+
+Sum of a Finite Geometric Series
+Sum of an Infinite Geometric Series
+
+Counting Principles
+Permutations
+Combinations
+
+DEFINITIONS
+
+Fundamental Counting Principle
+Permutations
+
+FORMULAS
+
+Number of Permutations of
+
+- n elements
+- n elements taken r at a time
+
+Number of Combinations of n elements taken r at a time
+
+Sample Spaces
+Probability
+Mutually Exclusive Events
+The complement of an event
+
+DEFINITIONS
+
+Experiment
+Outcomes
+Sample Space
+Event
+Event, Equally Likely Outcomes
+Probability
+Mutually Exclusive
+Complement
+
+FORMULAS (3 of)
+
+The Global Positioning System
+Introduction to Calculus: The Tangent Line Problem
+
+DEFINITIONS
+
+GPS

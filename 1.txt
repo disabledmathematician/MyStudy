@@ -1,0 +1,28 @@
+1 - Basics of Mathematics
+
+1. Addition and Subtraction
+2. Multiplication
+3. Long Division
+4. Introduction to Fractions
+5. Adding and Subtracting Fractions
+6. Multiplying Fractions
+7. Dividing Fractions
+8. Adding and Subtracting Decimals
+9. Multiplying and Dividing Decimals
+10. Fractions, Decimals, and Percents
+11. Percent Problems
+12. Ratios and Proportions
+13. Exponents and Order of Operations
+14. Negative and Positive Integers
+15. Introduction to Square Roots
+16. Negative and Fractional Powers
+17. Graphing in the Coordinate Plane
+18. Geometry—Triangles and Quadrilaterals
+19. Geometry—Polygons and Circles
+20. Number Theory—Prime Numbers and Divisors
+21. Number Theory—Divisibility Tricks
+22. Introduction to Statistics
+23. Introduction to Probability
+24. Introduction to Algebra
+
+Charles Truscott Watters

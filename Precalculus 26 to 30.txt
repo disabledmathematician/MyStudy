@@ -1,0 +1,75 @@
+Matrices
+Addition & Scalar Multiplication of Matrices
+Matrix Multiplication
+Applications to Systems of Linear Equations
+
+DEFINITIONS
+
+Matrix, Order / Size, Rows, Columns
+Two Matrices are Equal if
+Sum of Two Matrices
+Scalar Multiple
+Zero Matrix
+Identity Matrix
+Product of Two m x p Matrices
+
+Inverses of Matrices
+Inverse of a 2 x 2 Matrix
+Determinants
+
+DEFINITIONS & FORMULAS
+
+Inverse
+Determinant
+Matrix Inverse Algorithm
+Formula for 2 x 2 Matrices
+
+Cramer's Rule
+Applications of Linear Systems
+Computer Graphics
+
+DEFINITIONS
+
+Cramer's Rule
+
+Conic Sections
+Circles
+Parabolas
+
+DEFINITIONS
+
+Conic Section
+Circle, Centre of, Radius
+Parabola
+Directix, Focus, Axis
+
+FORMULAS
+
+Standard Form of a Circle
+Standard Form of Parabolas with Vertex at (h, k)
+
+- Vertical Axis, Directix
+- Horizontal Axis, Directix
+
+Ellipses
+Hyperbolas
+
+DEFINITIONS
+
+Ellipse, Foci, Major Axis, Centre, Minor Axis
+Eccentricity
+Hyperbola, Foci, Vertices, Transverse Axis, Centre
+
+FORMULAS
+
+Standard Form of an Ellipse
+
+- Horizontal Major Axis
+- Vertical Major Axis
+- Foci
+
+Standard Form of a Hyperbolas
+
+- Transverse Axis, Horizontal
+- Transverse Axis, Vertical
+- Vertices, Foci

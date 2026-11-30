@@ -1,0 +1,55 @@
+Interval Notation
+Properties of Inequalities
+Inequalities involving Absolute Values
+
+Interval Notation
+Properties of Inequalities
+
+Exponential Notation
+Review of Exponents
+Graphs of Exponential Functions
+The natural base e
+The natural Exponential Function
+
+DEFINITIONS & PROPERTIES
+
+Exponential Function
+Domain & Range of an Exponential Function
+Increasing/ Decreasing
+Intercept, Asymptote
+One-to-One / Inverse
+Natural base e
+Natural Exponential Function
+
+Logarithmic Functions
+Common Logarithms and Natural Logarithms
+Properties of Logarithms
+Graphs of Logarithmic Functions
+The Rule of 70
+
+DEFINITIONS & PROPERTIES
+
+Logarithmic Function
+Common Logarithms
+Domain, Range
+Increasing / Decreasing
+Intercept, Aymptote
+Logarithmic Equations - One-to-One, Inverse
+Graphs of Logarithmic and Exponential Functions
+Natural Logarithmic Function
+
+Rule of 70, Properties of Logarithms
+
+The change of base formula
+Logarithms of Products, Quotients & Powers
+Applications of Logarithms
+
+THEOREMS & PROPERTIES
+
+Change of Base
+Rule of 71
+Logarithm of Product, Logarithm of Quotient, Logarithm of Power
+
+Equations Involving Logarithms and Exponents
+Approximate Solutions
+Applications

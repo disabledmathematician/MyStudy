@@ -37,5 +37,3 @@ DEFINITIONS & FORMULAS
 
 - System of Linear Equations
 - Solution to the System
-
-

@@ -34,7 +34,6 @@ Zeros of the Equation
 Binomial
 Trinomial
 
-
 Factoring Quadratic Polynomials that have no constant
 Factoring the difference of two Squares
 Factoring perfect Trinomials
@@ -44,4 +43,3 @@ DEFINITIONS & FORMULAS
 Constant term
 Perfect Square trinomials
 Difference of Two Squares
-

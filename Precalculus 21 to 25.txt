@@ -1,0 +1,63 @@
+The law of sines
+Angle-angle-side (AAS) and Angle-side-angle (ADA) Problems
+Side-side-angle (SSA) Problems
+Area Formula
+
+DEFINITIONS
+
+- Law of Sines
+
+- Area Formula
+
+The law of Cosines
+Side-side-side (SSS) and Side-angle-side (SAS) Problems
+Side-side-angle (SSA) Problems
+Heron's Area Formula
+
+DEFINITIONS
+
+- Law of Cosines
+- Heron's Area Formula
+
+Vectors
+Vector Operations
+Unit Vectors
+
+DEFINITIONS & FORMULAS
+
+Directed Line Segment
+Initial Point, Terminal Point
+Length / Magnitude
+Equivalent / Vector
+Standard Position, Components
+Component Form
+Vector / Unit Vector
+Standard unit Vector i & j
+Trigonometric Form
+Scalar
+
+VECTOR OPERATIONS
+Addition
+Scalar Multiplication
+
+The Trigonometric form of a Complex Number
+Multiplication & Division Using the Trigonometric Form
+De-Moivre's Theorem
+
+DEFINITIONS & THEOREMS
+
+Absolute Value, Modulus 
+Trigonometric Form
+Multiplication & Division Using the Trigonometric Form
+De-Moivre's Theorem
+Complex Roots
+
+Systems of Linear Equations
+The Method of Substitution
+Gaussian Elimination & Elementary Row Operations
+Matrix Representation of a Linear System
+
+DEFINITIONS
+
+Elementary Row Operations for Systems of Linear Equations
+Elementary Row Operations for Matrices

@@ -33,5 +33,3 @@ Solving Systems of Linear Inequalities
 DEFINITIONS & FORMULAS
 
 Strict Inequality
-
-

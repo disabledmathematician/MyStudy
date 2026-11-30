@@ -1,0 +1,81 @@
+Functions
+Domain & Range
+
+DEFINITIONS & PROPERTIES
+
+Function
+Domain
+Range
+Independent Variable
+Dependent Variable
+Vertical Line Test
+
+Polynomial Functions
+Linear & Quadratic Functions
+Zeros or Roots of Equations
+The Quadratic Formula
+Even & Odd Functions 
+Intermediate Value Theorem
+
+DEFINITIONS & PROPERTIES
+
+Polynomial Function
+Linear Polynomial
+Quadratic Polynomial
+Zero or Root of a Function
+Even / Odd Functions
+
+THEOREMS & FORMULAS
+
+Quadratic Formula
+Intermediate Value Theorem
+
+Imaginary unit i
+Set of Complex Numbers
+Complex Conjugates
+Sums, Products, & Quotients of Complex Numbers
+The Fundamental Theorem of Algebrs
+Graphing Complex Numbers in the Complex Plane
+Fractals & the Mandelbrot Set
+
+DEFINITIONS & FORMULAS
+
+Imaginary unit i 
+Set of Complex or Imaginary Numbers
+Standard Form
+Complex Conjugate
+Complex Plane
+Mandelbrot Set
+
+THEOREM
+
+Fundamental Theorem of Algebrs
+
+Rational Functions
+Horizontal and Vertical Asymptotes
+
+DEFINITIONS & PROPERTIES
+
+Rational Function
+Domain
+Vertical Asymptotes
+Horizontal Asymptotes
+
+Test for Horizontal Asymptotes
+
+Combinations of Functions
+Inverse Functions
+Graphs of Inverse Functions
+One-to-One Functions & the Horizontal Line Test
+Finding Inverse Functions
+
+DEFINITIONS & PROPERTIES
+
+Addition & Multiplication of Functions
+Composition of 2 Functions
+Domain
+Inverse
+Uniqueness
+Graphs & Symmetry
+One-to-One
+Horizontal Line Test

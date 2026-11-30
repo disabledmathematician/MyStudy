@@ -1,0 +1,82 @@
+Exponential and Logarithmic Models
+Exponential Growth & Decay
+Gaussian Models
+Logistic Growth Models
+Newton's Law of Cooling
+
+Models: Exponential Growth, Exponential Decay, Gaussian Model, Logistic Growth, Newton's Law of Cooling
+
+Definition of Angle
+Coterminal Angle
+Complementary & Supplementary Angles
+Degree Measure & Radian Measure
+Other Units of Angle Measurement: Minutes & Seconds
+Arc Length Formula
+Linear & Angular Speed
+
+DEFINITIONS & FORMULAS
+
+Angle, Vertex
+Positive angles, negative angles
+Coterminal Angles
+Degree
+Acute Angle, Right Angle
+Obtuse Angle, Straight Angle
+Full Revolution
+Complementary, Supplementary
+Radian
+Minute
+Second
+Linear Speed
+Angular Speed
+Quadrant
+
+Pythagorean Theorem
+Triangle Definition of Trigonometric Functions
+Trigonometric Values for 30 deg, 45 deg, 60 deg
+
+DEFINITIONS & PROPERTIES
+
+sin theta, cos theta, tan theta
+csc theta, sec theta, cot theta
+
+THEOREMS & IDENTITIES
+
+Pythagorean Theorem
+Pythagorean Identities (3)
+Reciprocal Relationships (3)
+
+Trigonometric Functions for an Arbitrary Angle
+Quadrants and the Sign of Trigonometric Functions
+Trigonometric Values for Common Angles
+Reference Angles
+Trigonometric Functions as Functions of Real Numbers
+
+DEFINITIONS
+
+Theta, Angle
+x, y point
+sin theta, cos theta, tan theta
+csc theta, sec theta, cot theta
+Reference Angle Theta Prime
+Terminal Side
+Horizontal Axis
+
+Quadrants and the Signs of Trig Functions
+Trigonometric Values of Common Angles
+
+Graphs of the Sine & Cosine Functions
+Graphs of General Sine & Cosine Functions where y = d + asin(bx - c) & y = d + acos(bx - c)
+
+Amplitude
+Period
+Horizontal Translations and Phase Shifts
+Vertical Translations
+
+DEFINITIONS
+
+General Sine & Cosine Functions
+Amplitude
+Period
+Phase Shift
+Vertical Translation

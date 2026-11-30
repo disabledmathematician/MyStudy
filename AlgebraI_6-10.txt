@@ -44,4 +44,3 @@ Drawing Graphs based on Slope-Intercept Form
 DEFINITIONS
 
 Slope Intercept Form of a Line
-

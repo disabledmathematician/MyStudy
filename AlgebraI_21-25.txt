@@ -35,4 +35,3 @@ Right Triangle
 Hypotenuse
 Legs of a Triangle
 Pythagorean Theorem
-
